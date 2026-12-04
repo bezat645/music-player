@@ -21,10 +21,10 @@ This engine manages song metadata and simulates playback navigation by manipulat
 ├── short_report.md             # Design diagrams, complexity analysis, and variant comparison
 └── README.md             # Project documentation (this file)
 
-⚙️ Prerequisites
+Prerequisites
 
 Python 3.6+ (No external third-party libraries are required).
-**🚀 How to Run
+** How to Run
 1. Run the Demonstration & Automated Tests
 To see the Section 7 example scenario in action and verify that all edge cases pass, run the test script:
 
